@@ -4,7 +4,7 @@
 
 ## Pre-requirements 
 
-- [Poetry](https://python-poetry.org/docs/#installation).
+- [uv](https://docs.astral.sh/uv/getting-started/installation/) (recommended) or [Poetry](https://python-poetry.org/docs/#installation).
 - [Conda](https://conda.io/projects/conda/en/latest/user-guide/install/index.html). I advice using Miniconda
 - VS Code — [Ubuntu](https://code.visualstudio.com/docs/setup/linux), [macOS](https://code.visualstudio.com/docs/setup/mac) and [Windows](https://code.visualstudio.com/docs/setup/windows) installation guides.
 - (Optional) CUDA Version: 11.4; Driver Version: 470.129.06 — [Installation](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html).
@@ -25,7 +25,30 @@ In order to update or gain this knowledge you can use list of next tutorials and
 
 ## Setup environment 
 
-### Poetry (Main)
+### uv (Recommended)
+
+1. Install uv using [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/).
+    > **Important**: Check if it is working using `uv --version`.
+2. Create virtual environment and install dependencies:
+    ```bash
+    uv sync
+    ```
+
+In order to activate the environment:
+
+```bash
+source .venv/bin/activate
+```
+
+Or run commands directly without activating:
+
+```bash
+uv run jupyter lab --port 7766
+```
+
+> **Important**: you should be inside your project folder to do it.
+
+### Poetry
 
 1. Install Poetry using [Poetry full guide](https://python-poetry.org/docs/#installation).
     > **Important**: Check if it is working using `poetry --version`.
